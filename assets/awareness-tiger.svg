@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-labelledby="title desc">
+  <title id="title">老虎｜憤怒覺察</title>
+  <desc id="desc">以深綠與暖橙虎紋呈現生悶氣、表達與責備三種憤怒狀態。</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffaf0"/><stop offset="1" stop-color="#eadfcb"/></linearGradient>
+    <linearGradient id="ember" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b85f35"/><stop offset="1" stop-color="#d89a55"/></linearGradient>
+  </defs>
+  <rect width="900" height="1200" rx="56" fill="url(#paper)"/>
+  <rect x="24" y="24" width="852" height="1152" rx="42" fill="none" stroke="#b8955c" stroke-width="4"/>
+  <g fill="#30493a" opacity=".95">
+    <path d="M0 150h260l-120 74H0z"/><path d="M900 258H640l128 78h132z"/><path d="M0 420h210L92 492H0z"/>
+    <path d="M900 515H680l116 72h104z"/><path d="M0 690h250l-138 78H0z"/><path d="M900 790H650l134 78h116z"/>
+    <path d="M0 955h220l-118 72H0z"/><path d="M900 1038H670l125 72h105z"/>
+  </g>
+  <circle cx="450" cy="330" r="150" fill="url(#ember)" opacity=".18"/>
+  <text x="450" y="120" text-anchor="middle" fill="#6f5b3b" font-family="serif" font-size="30" letter-spacing="8">身覺心語｜覺察牌卡</text>
+  <text x="450" y="320" text-anchor="middle" fill="#30493a" font-family="serif" font-size="88" font-weight="700">老虎</text>
+  <text x="450" y="406" text-anchor="middle" fill="#a86547" font-family="sans-serif" font-size="48" font-weight="700">憤怒覺察</text>
+  <path d="M250 462h400" stroke="#b8955c" stroke-width="3"/>
+  <text x="450" y="560" text-anchor="middle" fill="#4b473e" font-family="sans-serif" font-size="31">先觀察生氣出現時</text>
+  <text x="450" y="614" text-anchor="middle" fill="#4b473e" font-family="sans-serif" font-size="31">我的感受、情境與不同可能</text>
+  <g font-family="sans-serif" font-size="34" font-weight="700" text-anchor="middle">
+    <rect x="90" y="720" width="210" height="112" rx="56" fill="#f3e5d7" stroke="#b8955c"/><text x="195" y="790" fill="#7f4934">生悶氣</text>
+    <rect x="345" y="720" width="210" height="112" rx="56" fill="#e4e9df" stroke="#798d7f"/><text x="450" y="790" fill="#30493a">表達</text>
+    <rect x="600" y="720" width="210" height="112" rx="56" fill="#f3d9c8" stroke="#a86547"/><text x="705" y="790" fill="#8e402b">責備</text>
+  </g>
+  <text x="450" y="955" text-anchor="middle" fill="#30493a" font-family="serif" font-size="42">看見狀態・感受身體・選擇表達</text>
+  <path d="M270 1025h360" stroke="#b8955c" stroke-width="3"/>
+  <text x="450" y="1098" text-anchor="middle" fill="#6f5b3b" font-family="sans-serif" font-size="25" letter-spacing="4">陪你從身體開始，更了解自己</text>
+</svg>
